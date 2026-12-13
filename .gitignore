@@ -13,3 +13,6 @@ trainz_reimplementation/build/
 
 # OS noise
 .DS_Store
+
+# Prebuilt game binaries (Windows exe + Android apk)
+!trainz_reimplementation_builds.zip
