@@ -1,0 +1,15 @@
+# Tools, samples and archives downloaded for analysis
+tools_dl/
+samples/
+*.zip
+base.apk
+CC206.zip
+OBJEK REL.zip
+
+# Godot cache and build output
+trainz_reimplementation/.import/
+trainz_reimplementation/.godot/
+trainz_reimplementation/build/
+
+# OS noise
+.DS_Store

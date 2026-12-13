@@ -1,0 +1,36 @@
+kuid                                    <kuid:-2003:1994>
+username                                "[NTD] - Rel 1067mm 001"
+trainz-build                            2.9
+category-class                          "TR"
+category-region                         "ID;JP"
+category-era                            "2000s;2010s"
+kind                                    "track"
+istrack                                 1
+visible-on-minimap                      1
+grounded                                0.085
+author                                  "raditya"
+organisation                            "-"
+description                             "-"
+category-keyword                        "-"
+
+mesh-table
+{
+  default
+  {
+    mesh                                "rel1.im"
+  }
+}
+
+track
+{
+  mesh-length                           2.37
+  
+  track-lod-tree
+  {
+    mesh                                "default"
+  }
+}
+
+kuid-table
+{
+}

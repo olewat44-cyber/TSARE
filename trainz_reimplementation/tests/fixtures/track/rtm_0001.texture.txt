@@ -1,0 +1,3 @@
+Primary=rtm_0001.jpg
+Tile=st
+hint=dynamic

@@ -1,0 +1,233 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=4
+
+_global_script_classes=[ {
+"base": "Reference",
+"class": "AIDriver",
+"language": "GDScript",
+"path": "res://scripts/systems/ai_driver.gd"
+}, {
+"base": "Reference",
+"class": "BrakeSystem",
+"language": "GDScript",
+"path": "res://scripts/train_physics/brake_system.gd"
+}, {
+"base": "Spatial",
+"class": "CameraRig",
+"language": "GDScript",
+"path": "res://scripts/camera/camera_rig.gd"
+}, {
+"base": "CanvasLayer",
+"class": "ContentManager",
+"language": "GDScript",
+"path": "res://scripts/gameplay/content_manager.gd"
+}, {
+"base": "Reference",
+"class": "Coupler",
+"language": "GDScript",
+"path": "res://scripts/train_physics/coupler.gd"
+}, {
+"base": "CanvasLayer",
+"class": "FolderBrowser",
+"language": "GDScript",
+"path": "res://scripts/gameplay/folder_browser.gd"
+}, {
+"base": "CanvasLayer",
+"class": "ImporterWindow",
+"language": "GDScript",
+"path": "res://scripts/gameplay/importer_window.gd"
+}, {
+"base": "Node",
+"class": "LocomotiveController",
+"language": "GDScript",
+"path": "res://scripts/locomotive/locomotive_controller.gd"
+}, {
+"base": "Control",
+"class": "MeshPreview",
+"language": "GDScript",
+"path": "res://scripts/gameplay/mesh_preview.gd"
+}, {
+"base": "CanvasLayer",
+"class": "PauseMenu",
+"language": "GDScript",
+"path": "res://scripts/gameplay/pause_menu.gd"
+}, {
+"base": "Spatial",
+"class": "RouteBuilder",
+"language": "GDScript",
+"path": "res://scripts/gameplay/route_builder.gd"
+}, {
+"base": "CanvasLayer",
+"class": "SettingsPanel",
+"language": "GDScript",
+"path": "res://scripts/gameplay/settings_panel.gd"
+}, {
+"base": "Reference",
+"class": "Station",
+"language": "GDScript",
+"path": "res://scripts/railway/station.gd"
+}, {
+"base": "Reference",
+"class": "TrackNetwork",
+"language": "GDScript",
+"path": "res://scripts/railway/track_network.gd"
+}, {
+"base": "Reference",
+"class": "TrackPath",
+"language": "GDScript",
+"path": "res://scripts/railway/track_path.gd"
+}, {
+"base": "Reference",
+"class": "TrackSignal",
+"language": "GDScript",
+"path": "res://scripts/railway/track_signal.gd"
+}, {
+"base": "CanvasLayer",
+"class": "TrainHUD",
+"language": "GDScript",
+"path": "res://scripts/gameplay/hud.gd"
+}, {
+"base": "Reference",
+"class": "TrainSimulation",
+"language": "GDScript",
+"path": "res://scripts/train_physics/train_sim.gd"
+}, {
+"base": "Reference",
+"class": "TrainVehicle",
+"language": "GDScript",
+"path": "res://scripts/train_physics/vehicle.gd"
+}, {
+"base": "Spatial",
+"class": "TrainVisual",
+"language": "GDScript",
+"path": "res://scripts/gameplay/train_visual.gd"
+}, {
+"base": "Reference",
+"class": "TsaAssetFiles",
+"language": "GDScript",
+"path": "res://addons/trainz_content_importer/core/asset_files.gd"
+}, {
+"base": "Reference",
+"class": "TsaAssetInspector",
+"language": "GDScript",
+"path": "res://addons/trainz_content_importer/core/asset_inspector.gd"
+}, {
+"base": "Reference",
+"class": "TsaConfigParser",
+"language": "GDScript",
+"path": "res://addons/trainz_content_importer/core/config_parser.gd"
+}, {
+"base": "Reference",
+"class": "TsaDependencyChecker",
+"language": "GDScript",
+"path": "res://addons/trainz_content_importer/core/dependency_checker.gd"
+}, {
+"base": "Reference",
+"class": "TsaIM",
+"language": "GDScript",
+"path": "res://addons/trainz_content_importer/core/im_parser.gd"
+}, {
+"base": "Reference",
+"class": "TsaImMesh",
+"language": "GDScript",
+"path": "res://addons/trainz_content_importer/core/im_mesh.gd"
+}, {
+"base": "Reference",
+"class": "TsaImporter",
+"language": "GDScript",
+"path": "res://addons/trainz_content_importer/core/importer.gd"
+}, {
+"base": "Reference",
+"class": "TsaObj",
+"language": "GDScript",
+"path": "res://addons/trainz_content_importer/core/obj_parser.gd"
+}, {
+"base": "Reference",
+"class": "TsaTextureTxt",
+"language": "GDScript",
+"path": "res://addons/trainz_content_importer/core/texture_txt.gd"
+}, {
+"base": "Reference",
+"class": "TsaTgaDecoder",
+"language": "GDScript",
+"path": "res://addons/trainz_content_importer/core/tga_decoder.gd"
+} ]
+_global_script_class_icons={
+"AIDriver": "",
+"BrakeSystem": "",
+"CameraRig": "",
+"ContentManager": "",
+"Coupler": "",
+"FolderBrowser": "",
+"ImporterWindow": "",
+"LocomotiveController": "",
+"MeshPreview": "",
+"PauseMenu": "",
+"RouteBuilder": "",
+"SettingsPanel": "",
+"Station": "",
+"TrackNetwork": "",
+"TrackPath": "",
+"TrackSignal": "",
+"TrainHUD": "",
+"TrainSimulation": "",
+"TrainVehicle": "",
+"TrainVisual": "",
+"TsaAssetFiles": "",
+"TsaAssetInspector": "",
+"TsaConfigParser": "",
+"TsaDependencyChecker": "",
+"TsaIM": "",
+"TsaImMesh": "",
+"TsaImporter": "",
+"TsaObj": "",
+"TsaTextureTxt": "",
+"TsaTgaDecoder": ""
+}
+
+[application]
+
+config/name="Trainz Reimplementation"
+config/description="Independent railway simulation with Trainz content import."
+run/main_scene="res://scenes/main_menu/MainMenu.tscn"
+boot_splash/show_image=false
+boot_splash/bg_color=Color( 0.09, 0.11, 0.13, 1 )
+config/icon="res://icon.png"
+
+[autoload]
+
+SettingsManager="*res://scripts/systems/settings_manager.gd"
+TsaService="*res://addons/trainz_content_importer/core/tsa_service.gd"
+ContentRegistry="*res://scripts/systems/content_registry.gd"
+GameSession="*res://scripts/systems/game_session.gd"
+
+[display]
+
+window/size/width=1280
+window/size/height=720
+window/size/test_width=1280
+window/size/test_height=720
+window/stretch/mode="2d"
+window/stretch/aspect="expand"
+window/orientation=0
+
+[physics]
+
+common/enable_pause_aware_picking=true
+
+[rendering]
+
+quality/driver/driver_name="GLES2"
+vram_compression/import_etc=true
+vram_compression/import_etc2=false
+quality/shadow_atlas/size=1024
+quality/shadows/filter_mode=0
+environment/default_clear_color=Color( 0.55, 0.68, 0.8, 1 )
+environment/default_environment="res://scenes/environment/DefaultEnvironment.tres"
